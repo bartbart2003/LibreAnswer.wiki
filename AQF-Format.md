@@ -23,4 +23,4 @@ An example of that line would be:
 - "abcd", in which there is 1 question and 4 answers, one of them is correct.
 - "tf", in which there is 1 question and 4 true/false answers. Any amount of them can be correct.
 
-**Extra info** is additional information that will be displayed after the user answers the question. It can contain extra details about the subject of the question.
+**Extra info** is additional information that will be displayed after the user answers the question. It can contain extra details about the subject of the question. If it's blank, then it won't be displayed at all.
