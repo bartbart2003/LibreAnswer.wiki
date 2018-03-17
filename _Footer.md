@@ -1,0 +1,1 @@
+This is the LibreAnswer wiki. If you want to ask something or report an error, feel free to [open an issue](../issues).
