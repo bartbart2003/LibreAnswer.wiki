@@ -29,4 +29,4 @@ An example of that line would be:
 - "tf", in which there is 1 question and 4 true/false answers. Any amount of them can be correct.
 
 **Extra info** is additional information that will be displayed after the user answers the question. It can contain extra details about the subject of the question. If it's blank, then it won't be displayed at all.
-**WARNING: "tf" questions and extra info are not allowed in the "test" pack type.**  
+**WARNING: "tf" questions and extra info are not supported in the "test" pack type.**  
