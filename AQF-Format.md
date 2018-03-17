@@ -7,6 +7,11 @@ This line is created according to the following format:
 `packname,packDisplayName,type,author,description,language,license,attributes,difficulty(1-5)`  
 An example of that line would be:  
 `"linux","Linux","standard","bartbart2003","Question pack with questions about Linux.","English","MIT License","fh","4"`  
+**Pack type** can be:
+- "standard", in which game ends after a wrong answer.
+- "quiz", which allows users to continue playing the game after a wrong answer. It also displays your score after the end of the game.
+- "test", in which user can freely navigate between questions and change answers. After ending the test, user answers are stored on the server. You can access them from the LibreAnswer Admin panel.
+
 **Pack attributes** are letters that modify the behavior of the gameplay. They can be:
 - "f", which enables the 50/50 lifeline
 - "h", which enables the hint lifeline
