@@ -18,7 +18,7 @@ Question lines are created according to the following format:
 `question,hint,answer1,answer2,answer3,answer4,correctAnswer(1-4),questionType,extraInfo`  
 An example of that line would be:  
 `"Who created Linux?","He is from Finland","Steve Ballmer","Steve Jobs","Linus Torvalds","Andy Rubin","3","abcd","He was born in 1969."`  
-**One line is one question.**
+**One line is one question.**  
 **Question types:
 - "abcd", in which there is 1 question and 4 answers, one of them is correct.
 - "tf", in which there is 1 question and 4 true/false answers. Any amount of them can be correct.
