@@ -1,2 +1,2 @@
 Welcome to the LibreAnswer wiki!
-Pages are in the sidebar. --->
+Here you can learn how to create question packs (look at the sidebar on the right).
