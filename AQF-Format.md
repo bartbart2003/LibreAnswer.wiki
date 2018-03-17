@@ -7,6 +7,11 @@ This line is created according to the following format:
 `packname,packDisplayName,type,author,description,language,license,attributes,difficulty(1-5)`  
 An example of that line would be:  
 `"linux","Linux","standard","bartbart2003","Question pack with questions about Linux.","English","MIT License","fh","4"`  
+**Pack attributes** are letters that modify the behavior of the gameplay. They can be:
+- "f", which enables the 50/50 lifeline
+- "h", which enables the hint lifeline
+
+So in the example above ("fh") both lifelines are enabled.
 ## Adding questions
 The next lines contain questions.  
 Question lines are created according to the following format:  
@@ -14,3 +19,8 @@ Question lines are created according to the following format:
 An example of that line would be:  
 `"Who created Linux?","He is from Finland","Steve Ballmer","Steve Jobs","Linus Torvalds","Andy Rubin","3","abcd","He was born in 1969."`  
 **One line is one question.**
+**Question types:
+- "abcd", in which there is 1 question and 4 answers, one of them is correct.
+- "tf", in which there is 1 question and 4 true/false answers. Any amount of them can be correct.
+
+**Extra info** is additional information that will be displayed after the user answers the question. It can contain extra details about the subject of the question.
