@@ -1,6 +1,6 @@
 **Creating question packs**
 - [Introduction](Introduction)
-- AQF Format
-- Example packs
-- Importing AQF files into server
-- Pack types comparison
+- [AQF Format](AQF-Format)
+- [Example Packs](Example-Packs)
+- [Importing AQF Files Into Server](Importing-AQF)
+- [Pack Types Comparison](Types-Comparison)
