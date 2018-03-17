@@ -1,5 +1,4 @@
-# LibreAnswer for Creators
-## AQF Format
+# AQF Format
 **aqf** (**A**nswer **Q**uestions **F**ormat) is a file format used by LibreAnswer for storing question packs.
 ## Question pack info
 The first line contains information about the question pack, like name and author.  
