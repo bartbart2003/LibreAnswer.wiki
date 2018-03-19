@@ -1,24 +1,36 @@
 # Example Pack + Explanation
 ## Example pack
-`"linux","Linux","standard","bartbart2003","Question pack with questions about Linux.","English","MIT License","fh","4"`  
-`"Who created Linux?","He was born in 1969","Steve Ballmer","Steve Jobs","Linus Torvalds","Andy Rubin","3","abcd",""`  
-`"When was Linux released?","The same year as the Warsaw Radio Mast collapsed","1981","1991","1994","2001","2","abcd",""`  
+`"geography","Geography","standard","bartbart2003","Question pack with questions about geography.","English","MIT License","fh","4"`  
+`# Hope you enjoy this pack! :-)`  
+`"What is the capital of Belgium?","Population: about 177 thousands","Brussels","Seoul","Tokyo","Paris","1","abcd",""`  
+`"Which cities are in France?","2 of the answers are correct","Paris","London","Warsaw","Nantes","tfft","tf",""`  
 ## Explanation
-First line contains information about question pack:
-- packname: "linux"
-- display name: "Linux"
+The first line contains information about question pack:
+- packname: "geography"
+- display name: "Geography"
 - pack type: "standard"
 - pack author: "bartbart2003"
-- description: "Question pack with questions about Linux."
+- description: "Question pack with questions about geography."
 - language: "English"
 - license:: "MIT License"
 - attributes: "fh"
 - difficulty: 4 (4/5)
 
-Next lines contain questions (1 line = 1 question). For example, the first question is "Who created Linux?". Hint is 'He was born in 1969". Question type is "abcd". Answers are:
-- A: Steve Ballmer
-- B: Steve Jobs
-- C: Linus Torvalds
-- D: Andy Rubin
+The second line is a **comment**. Comments start with # and they are ignored while importing. You can write anything you want there, like info about your question pack. You can place comment lines anywhere inside the file.  
 
-The correct answer is "3", which means "C" (1=A, 2=B, 3=C, 4=D). There is no extra info, so no additional information will be shown after answering the question.
+Next lines contain questions (1 line = 1 question).  
+
+The **first question** is **"What is the capital of Belgium?"**. Hint is **"Population: about 177 thousands"**. Question type is **"abcd"**. Answers are:
+- A: Brussels
+- B: Seoul
+- C: Tokyo
+- D: Paris
+
+The correct answer is **"3"**, which means "C" (1=A, 2=B, 3=C, 4=D). There is no extra info, so no additional information will be shown after answering the question.  
+The **second question** is **"Which cities are in France?"**. Hint is **"2 of the answers are correct"**. Question type is **"tf"** (true/false). Answers are:
+- A: Paris
+- B: London
+- C: Warsaw
+- D: Nantes
+
+The answer key is **"tfft"**, which means that the first answer ("Paris") is **true**, the second and the third one ("London" and "Warsaw") are **false**, and the fourth one ("Nantes") is **true**. There is no extra info, so no additional information will be shown after answering the question.
