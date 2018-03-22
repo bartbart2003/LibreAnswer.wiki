@@ -5,5 +5,5 @@
 - [Importing AQF Files Into Server](Importing-AQF)
 - [Submitting Question Packs](Submitting-Packs)
 
-[LibreAnswer Creator](http://libreanswer.bartbart.pl/creator)  
+[LibreAnswer Creator](http://creator.bartbart.pl)  
 [Question packs in repo](../tree/master/packs)
