@@ -13,10 +13,8 @@
 - [Translations](Translations)
 - [Session Variables](Session-Variables)
 - [Tables Structure](Tables-Structure)
-- [Support](Support-Devs)
 
 **For admins (Work in Progress)**
 - [Confirmed Working Setups](Working-Setups)
 - [Admin Panel](Admin-Panel)
 - [.htaccess Rules](htaccess-Rules)
-- [Support](Support-Admins)
