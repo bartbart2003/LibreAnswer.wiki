@@ -8,7 +8,7 @@
 [LibreAnswer Creator](http://creator.bartbart.pl)  
 [Question packs in repo](../tree/master/packs)
 
-**For developers (Work in Progress)**
+**For developers**
 - [main.php](main.php)
 - [Translations](Translations)
 - [Session Variables](Session-Variables)
