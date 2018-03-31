@@ -1,0 +1,2 @@
+# .htaccess Rules
+LibreAnswer uses *.htaccess* files to prevent files with sensitive information (like database password) from being accessed by users. They are located in the private/ and the admin/private folders. You must have mod_rewrite enabled and Apache properly configured for it to work. When an user visits [server address]/private from the browser, the server should output an 403 Forbidden error.
