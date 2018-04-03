@@ -16,7 +16,7 @@ An example of that line would be:
 - "h", which enables the hint lifeline
 - "b", which enables the usage of random backgrounds from the backgrounds/ folder of the game
 
-So in the example above ("fh") both lifelines are enabled.
+So in the example above ("fh"), 2 lifelines are enabled, but backgrounds are disabled.
 ## Adding questions
 The next lines contain questions.  
 Question lines are created according to the following format:  
