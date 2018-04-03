@@ -19,3 +19,4 @@
 - [Admin Panel](Admin-Panel)
 - [.htaccess Rules](htaccess-Rules)
 - [Stats](Stats)
+- [Backgrounds] (Backgrounds)
