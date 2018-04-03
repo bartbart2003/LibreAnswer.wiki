@@ -1,0 +1,2 @@
+# Stats
+There are 2 files called *stats.php* in LibreAnswer's source code. The first one is located in the root folder of the game, and the second one is in the admin/ folder. These files are included on most pages of the game, right before head closing tag. They are primarily intended for adding Matomo tracking code to the game, but maybe you can use it for intergration with other software too.
