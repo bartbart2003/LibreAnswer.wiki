@@ -14,6 +14,7 @@ An example of that line would be:
 **Pack attributes** are letters that modify the behavior of the gameplay. They can be:
 - "f", which enables the 50/50 lifeline
 - "h", which enables the hint lifeline
+- "b", which enables the usage of random backgrounds from the backgrounds/ folder of the game
 
 So in the example above ("fh") both lifelines are enabled.
 ## Adding questions
