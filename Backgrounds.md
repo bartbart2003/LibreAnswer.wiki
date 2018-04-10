@@ -1,2 +1,2 @@
 # Backgrounds
-When a question pack has the attribute **b**, there are random backgrounds displayed during gameplay. These backgrounds are randomly selected from the backgrounds/ directory of the game. You can upload your own images there. Supported image formats are *jpg* and *png*.
+When a question pack has the attribute *b*, there are random backgrounds displayed during gameplay. These backgrounds are randomly selected from the backgrounds/ directory of the game. You can upload your own images there. Supported image formats are **jpg** and **png**.
