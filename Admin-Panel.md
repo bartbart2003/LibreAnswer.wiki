@@ -1,4 +1,4 @@
 # Admin Panel
 LibreAnswer has an admin panel. It can be accessed by visiting [your server address]/admin. Password is set in the admin/private/main.php file (in the code). When logged in, there are several tools available:
-- Pack deletor - lets you delete question packs (with or without user answers)
+- Pack deletor - lets you delete question packs
 - Pack import - allows you to import question packs (from .aqf files, you must place them in the admin/import folder on the server)
