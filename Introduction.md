@@ -1,5 +1,5 @@
 # Creating question packs - Introduction
-So you are here and you want to start creating your own question pack. It isn't hard. You can do it using any text editor.
+So you are here and you want to start creating your own question pack. The process is easy. You only need a text editor and some time.
 ## What are question packs?
 Question packs are packages that contain questions for LibreAnswer. They are usually stored in an .aqf file.
 ## How to start creating a question pack?
