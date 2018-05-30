@@ -14,7 +14,7 @@
 - [Session Variables](Session-Variables)
 - [Tables Structure](Tables-Structure)
 
-**For admins (Work in Progress)**
+**For admins**
 - [Confirmed Working Setups](Working-Setups)
 - [Admin Panel](Admin-Panel)
 - [.htaccess Rules](htaccess-Rules)
