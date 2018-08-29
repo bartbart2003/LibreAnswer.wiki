@@ -4,5 +4,5 @@ The easiest way to do this is to open a pull request at the [LibreAnswer-packs](
 By doing that your question pack has the chance to be uploaded to the official LibreAnswer server.   
 Please describe your question pack in the pull request description.  
 Keep in mind that **not all** question packs may be added to this repo.  
-We don't want low-quality question packs or packs that are similiar to those already in that repository.  
+We don't want low-quality question packs or packs that are similiar to those already in this repository.  
 Packs may be in any language.
