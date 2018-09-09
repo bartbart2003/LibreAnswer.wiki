@@ -1,3 +1,4 @@
+# WARNING: THIS WIKI IS NOW DEPRECATED. A NEW WIKI IS PLANNED, BUT CURRENTLY THERE'S NO ETA.
 # Welcome to the LibreAnswer wiki!
 Contents (look at sidebar):
  - [Creating question packs](Introduction) - learn how to create your own question pack and where to submit it
